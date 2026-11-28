@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eduwiki.proftecnologia.it/sitemap.xml

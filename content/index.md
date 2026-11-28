@@ -1,5 +1,6 @@
 ---
 title: EduWiki Tecnologia
+description: "Wiki didattica di Tecnologia per la scuola secondaria di primo grado: 121 concetti spiegati su tre livelli, per il docente, per lo studente e in versione semplificata, con attività, UDA e rubriche pronte."
 ---
 
 # Impara, insegna e progetta Tecnologia
