@@ -43,7 +43,7 @@ Che cosa abbiamo letto, a che cosa è servito e quanto fidarsi. Gli studi sull'e
 
 ## Per approfondire
 
-La [[bibliografia-sul-gioco]] raccoglie 90 testi, compresi i libri del Padlet Restart.
+La [[bibliografia-sul-gioco]] raccoglie 91 testi, compresi i libri del Padlet Restart.
 
 ## Collegamenti
 

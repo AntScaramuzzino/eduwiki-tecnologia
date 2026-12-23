@@ -50,7 +50,7 @@ Se non c'è: [[catalogo-giochi-esterni]] o [[giochi-3d-proftecnologia]].
 - [[glossario-dei-giochi]]: 203 parole di chi gioca
 - [[game-design-lab]]: gli strumenti online
 - [[fonti-sul-game-design]]: che cosa abbiamo usato e quanto fidarsi
-- [[bibliografia-sul-gioco]]: 90 testi verificati
+- [[bibliografia-sul-gioco]]: 91 testi verificati
 
 ## Collegamenti con il resto del wiki
 
