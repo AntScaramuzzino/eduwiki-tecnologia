@@ -11,7 +11,7 @@ ultima_revisione: 2026-12-23
 
 # Bibliografia sul gioco
 
-91 testi su gioco, didattica e progettazione. Le opere marcate «Padlet» vengono dal [Padlet Restart](https://padlet.com/proftecnologia/restart-libreria-di-adventures-game-e-giochi-educativi-b4q8bvfi2vosnzr1) di Antonio Scaramuzzino, le altre sono state aggiunte. Dati bibliografici controllati il 23 dicembre 2026.
+95 testi su gioco, didattica e progettazione. Le opere marcate «Padlet» vengono dal [Padlet Restart](https://padlet.com/proftecnologia/restart-libreria-di-adventures-game-e-giochi-educativi-b4q8bvfi2vosnzr1) di Antonio Scaramuzzino, le altre sono state aggiunte. Dati bibliografici controllati il 23 dicembre 2026.
 
 > I dati di ogni voce hanno un riscontro (catalogo nazionale SBN, Crossref, sito o pagina del copyright). Le note invece sono scritte dall'IA senza aver letto i libri per intero: vanno riviste.
 
@@ -89,6 +89,10 @@ Usare elementi di gioco fuori dal gioco: che cosa promette e dove si ferma.
 - **Kapp, Karl M.** (2012), *The Gamification of Learning and Instruction*, Pfeiffer, in inglese. La gamification applicata alla formazione, con metodi e strategie. ISBN 9781118096345 · [SBN](https://opac.sbn.it/bid/VEA1115725)
 - **Werbach, Kevin; Hunter, Dan** (2020), *For the Win: The Power of Gamification and Game Thinking in Business, Education, Government, and Social Impact*, Wharton School Press, in inglese. Breve e ordinato: dinamiche, meccaniche, componenti. ISBN 9781613631058 · [SBN](https://opac.sbn.it/bid/SBT0032173)
 - **Bell, Kevin** (2018), *Game On! Gamification, Gameful Design, and the Rise of the Gamer Educator*, Johns Hopkins University Press, in inglese. Casi di corsi universitari ripensati con elementi di gioco. Da adattare con cautela alla secondaria di primo grado. ISBN 9781421423968 · [SBN](https://opac.sbn.it/bid/UDA0250126)
+- **Zichermann, Gabe; Cunningham, Christopher** (2011), *Gamification by Design. Implementing Game Mechanics in Web and Mobile Apps*, O'Reilly, in inglese. Manuale pratico per chi progetta siti e app. Gli esempi tecnici sono del 2011: leggetelo per le meccaniche, non per gli strumenti. ISBN 9781449397678 · [SBN](https://opac.sbn.it/bid/PAV0067181)
+- **Zichermann, Gabe; Linder, Joselin** (2010), *Game-Based Marketing. Inspire Customer Loyalty Through Rewards, Challenges, and Contests*, Wiley, in inglese. Premi, sfide e concorsi per fidelizzare i clienti. In classe serve a riconoscere le stesse tecniche in app e raccolte punti. ISBN 9780470562239 · [SBN](https://opac.sbn.it/bid/PAR1183455)
+- **Radoff, Jon** (2011), *Game On. Energize Your Business with Social Media Games*, Wiley, in inglese. Che cosa rende divertente un gioco e come si progetta, visto dai giochi sui social network. Taglio aziendale. ISBN 9780470936269 · [fonte](https://books.google.com/books?vid=ISBN9780470936269)
+- **Reeves, Byron; Read, J. Leighton** (2009), *Total Engagement. Using Games and Virtual Worlds to Change the Way People Work and Businesses Compete*, Harvard Business Press, in inglese. Giochi e mondi virtuali portati nel lavoro d'ufficio. Precede la moda della gamification e parla anche dei rischi, come stress e dipendenza. ISBN 9781422146576 · [fonte](https://books.google.com/books?vid=ISBN9781422146576)
 
 ## Storie tra più media
 
