@@ -11,7 +11,7 @@ ultima_revisione: 2026-12-23
 
 # Bibliografia sul gioco
 
-90 testi su gioco, didattica e progettazione. Le opere marcate «Padlet» vengono dal [Padlet Restart](https://padlet.com/proftecnologia/restart-libreria-di-adventures-game-e-giochi-educativi-b4q8bvfi2vosnzr1) di Antonio Scaramuzzino, le altre sono state aggiunte. Dati bibliografici controllati il 23 dicembre 2026.
+91 testi su gioco, didattica e progettazione. Le opere marcate «Padlet» vengono dal [Padlet Restart](https://padlet.com/proftecnologia/restart-libreria-di-adventures-game-e-giochi-educativi-b4q8bvfi2vosnzr1) di Antonio Scaramuzzino, le altre sono state aggiunte. Dati bibliografici controllati il 23 dicembre 2026.
 
 > I dati di ogni voce hanno un riscontro (catalogo nazionale SBN, Crossref, sito o pagina del copyright). Le note invece sono scritte dall'IA senza aver letto i libri per intero: vanno riviste.
 
@@ -35,7 +35,7 @@ Che cos'è un gioco e perché giochiamo: i classici e la storia del videogioco.
 - **Juul, Jesper** (2005), *Half-Real: Video Games between Real Rules and Fictional Worlds*, The MIT Press, in inglese. Un videogioco è fatto di regole vere e di un mondo inventato. Il libro studia come le due parti si aiutano o si contraddicono. ISBN 0262101106 · [SBN](https://opac.sbn.it/bid/UBO2898553)
 - **Sicart, Miguel** (2017), *Play Matters*, The MIT Press, in inglese. Sposta l'attenzione dal gioco (l'oggetto) al giocare (il modo di stare nelle cose). In sintonia con l'idea di Play di questo sito. ISBN 9780262534512 · [SBN](https://opac.sbn.it/bid/UBO4488433)
 - **Accordi Rickards, Marco** (2020), *Storia del videogioco. Dagli anni Cinquanta a oggi*, Carocci. Una storia del medium in italiano, comoda per collocare i giochi di cui si parla in classe. ISBN 978-88-290-0300-6 · [SBN](https://opac.sbn.it/bid/UBO4488469)
-- **Triberti, Stefano; Argenton, Luca** (2024), *Psicologia dei videogiochi. Mente, identità, esperienza nei mondi virtuali*, Maggioli. Che cosa succede a chi gioca, oltre gli allarmi e gli entusiasmi. Buona base per parlarne con le famiglie. ISBN 978-88-916-6803-5 · [SBN](https://opac.sbn.it/bid/MOD1784695)
+- **Triberti, Stefano; Riva, Giuseppe** (2024), *Psicologia dei videogiochi. Mente, identità, esperienza nei mondi virtuali*, Maggioli. Che cosa succede a chi gioca, oltre gli allarmi e gli entusiasmi. Buona base per parlarne con le famiglie. ISBN 978-88-916-6803-5 · [SBN](https://opac.sbn.it/bid/MOD1784695)
 
 ## Insegnare con il gioco
 
@@ -151,6 +151,7 @@ Libri a bivi in cui chi legge decide: un buon modello per progettare storie inte
 
 - **Dever, Joe** (2019), *I signori delle tenebre (Lupo Solitario)*, Vincent Books, traduzione di Alessandro Stanchi. Paragrafi numerati, scelte, scheda del personaggio. Il videogioco, italiano, racconta una vicenda nuova collocata tra il terzo e il quarto libro. *Videogioco:* Joe Dever's Lone Wolf (Forge Reply, 2013) (legame documentato). ISBN 978-88-904980-2-2 · [SBN](https://opac.sbn.it/bid/VIA0458486) · Padlet
 - **Jackson, Steve; Livingstone, Ian** (2018), *Lo stregone della montagna infuocata*, Magazzini Salani, traduzione di Efrem Orizzonte. Il capostipite della serie Fighting Fantasy. Smontarne la mappa dei bivi è un ottimo esercizio di diagrammi di flusso. ISBN 978-88-93673-93-8 · [SBN](https://opac.sbn.it/bid/TO02017025)
+- **Franceschelli, Giovanni** (2023), *Il risveglio dei polli. Librogioco*, Edizione dell'autore. Si gioca nei panni del Gallinaccio Supremo, a capo di polli geneticamente migliorati in esplorazione di una città umana. Tono comico, 120 paragrafi, mappe e schede; illustrazioni di Dario Cioffi. ISBN 9798397762908 · [SBN](https://opac.sbn.it/bid/RT10207266) · [Amazon](https://www.amazon.it/dp/B0CD16DGLL)
 
 ## Collegamenti
 
