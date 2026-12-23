@@ -12,7 +12,7 @@ Vedi [[panoramica]] e [[log]].
 > Stato: ingest in corso — pagine didattiche su coding/robotica e i temi della materia.
 
 ## Aree
-- 01 Fonti sintetizzate · 02 Concetti · 03 Metodologie · 04 Strumenti digitali · 05 Attività · 06 UDA · 07 Valutazione · 08 Inclusione · 09 Prompt · 10 Casi studio · 11 Glossario · 12 Contraddizioni
+- 01 Fonti sintetizzate · 02 Concetti · 03 Metodologie · 04 Strumenti digitali · 05 Attività · 06 UDA · 07 Valutazione · 08 Inclusione · 09 Prompt · 10 Casi studio · 11 Glossario · 12 Contraddizioni · 13 Giochi e game design
 
 ## Concetti (121)
 - [[agenda-2030]] — L'Agenda 2030 e gli obiettivi di sviluppo sostenibile: L'Agenda 2030 è un programma d'azione mondiale per lo sviluppo sostenibile, sottoscritto nel 2015 dai 193 Paesi membri dell'ONU. Si compo…
@@ -236,5 +236,113 @@ Vedi [[panoramica]] e [[log]].
 - [[inclusione-trasporti]] — Inclusione e didattica accessibile sui trasporti: Il modulo "Trasporti e mobilità" nell'area terziaria della tecnologia per la secondaria di I grado richiede di padroneggiare una terminol…
 - [[udl]] — Universal Design for Learning (UDL): Il Universal Design for Learning (UDL) è un framework pedagogico basato sulle
 
+## Giochi e game design (99)
 
-*Totale pagine di contenuto: 208.*
+Punto di ingresso: [[game-design]].
+
+### Guide e strumenti (29)
+- [[game-design]] — Giochi e game design
+- [[bibliografia-sul-gioco]] — Bibliografia sul gioco
+- [[brief-e-controllo-qualita-dei-giochi]] — Brief e controllo di qualità dei giochi
+- [[catalogo-giochi-esterni]] — Catalogo di giochi esterni
+- [[chimica-dei-100-giochi]] — La chimica dei 100 giochi
+- [[corso-diventa-game-designer]] — Corso per studenti: Diventa game designer
+- [[etica-del-gioco-a-scuola]] — Etica del gioco a scuola
+- [[fonti-sul-game-design]] — Fonti sul game design
+- [[game-design-canvas]] — Il Game Design Canvas
+- [[game-design-lab]] — Il Game Design Lab
+- [[game-design-panoramica]] — Panoramica: il sistema dei giochi ProfTecnologIA
+- [[giocare-per-imparare-corso-docenti]] — Corso per docenti: Giocare per imparare la Tecnologia
+- [[giochi-3d-proftecnologia]] — I giochi 3D
+- [[giochi-proftecnologia]] — I giochi ProfTecnologIA
+- [[gioco-inclusivo]] — Il gioco inclusivo
+- [[glossario-dei-giochi]] — Glossario dei giochi
+- [[meccaniche-di-gioco]] — Le meccaniche di gioco
+- [[modello-brief-di-un-gioco]] — Modello: brief di un gioco
+- [[play-di-resnick]] — Il Play di Mitchel Resnick
+- [[produzione-agentica-di-giochi]] — Produrre giochi con l'IA
+- [[profili-dei-giocatori]] — I profili dei giocatori
+- [[ricerca-sui-giochi-didattici]] — Che cosa dice la ricerca sui giochi didattici
+- [[serious-game-e-gamification]] — Serious game e gamification
+- [[serious-game-esempi]] — Serious game reali da conoscere
+- [[software-per-creare-giochi]] — Software per creare giochi
+- [[tavola-periodica-del-gioco]] — La tavola periodica del gioco
+- [[tipologie-e-inquadrature]] — Tipologie e inquadrature
+- [[tre-strade-per-un-serious-game]] — Tre strade per un serious game
+- [[valutare-un-gioco]] — Valutare un gioco didattico
+
+### Meccaniche di gioco (10)
+- [[meccaniche-da-tavolo]] — Meccaniche: Da tavolo
+- [[meccaniche-fondamenti]] — Meccaniche: Fondamenti
+- [[meccaniche-gamification]] — Meccaniche: Gamification
+- [[meccaniche-librogame]] — Meccaniche: Librogame
+- [[meccaniche-logica]] — Meccaniche: Logica di gioco
+- [[meccaniche-motori]] — Meccaniche: Motori di gioco
+- [[meccaniche-persuasive]] — Meccaniche: Persuasive
+- [[meccaniche-premi]] — Meccaniche: Premi
+- [[meccaniche-rischi]] — Meccaniche: Rischi da cercare
+- [[meccaniche-sistemi]] — Meccaniche: Sistemi e conseguenze
+
+### Schede dei giochi (60)
+- [[gioco-asta-dei-materiali]] — L'asta dei materiali
+- [[gioco-aula-in-scala]] — L'aula in scala
+- [[gioco-bit-dopo-bit]] — Bit dopo bit
+- [[gioco-borsa-dell-energia]] — Borsa dell'energia
+- [[gioco-caccia-al-greenwashing]] — Caccia al greenwashing
+- [[gioco-campione-misterioso]] — Il campione misterioso
+- [[gioco-campo-allo-scaffale]] — Dal campo allo scaffale
+- [[gioco-cantiere-antisismico]] — Cantiere antisismico
+- [[gioco-carriera-in-dieci-anni]] — La mia carriera in dieci anni
+- [[gioco-casa-che-impara]] — La casa che impara
+- [[gioco-casa-che-non-spreca]] — La casa che non spreca
+- [[gioco-casa-in-panne]] — Casa in panne
+- [[gioco-casa-passiva]] — Casa passiva
+- [[gioco-cavi-e-consorzi]] — Cavi e consorzi
+- [[gioco-centrale-operativa]] — Centrale operativa
+- [[gioco-chi-ha-copiato]] — Chi ha copiato
+- [[gioco-cifra-e-rompi]] — Cifra e rompi
+- [[gioco-commercio-mondiale]] — Commercio mondiale
+- [[gioco-computer-che-invecchia]] — Il computer che invecchia
+- [[gioco-comunita-energetica]] — Comunità energetica
+- [[gioco-dal-vapore-all-elettrico]] — Dal vapore all'elettrico
+- [[gioco-duello-di-algoritmi]] — Duello di algoritmi
+- [[gioco-fabbrica-che-cresce]] — La fabbrica che cresce
+- [[gioco-fabbrica-se-allora]] — La fabbrica SE-ALLORA
+- [[gioco-giornata-connessa]] — La giornata connessa
+- [[gioco-help-desk]] — Help desk
+- [[gioco-il-bacino]] — Il bacino
+- [[gioco-il-podere]] — Il podere
+- [[gioco-inganna-il-classificatore]] — Inganna il classificatore
+- [[gioco-interroga-la-macchina]] — Interroga la macchina
+- [[gioco-isola-senza-discarica]] — L'isola senza discarica
+- [[gioco-la-commessa]] — La commessa
+- [[gioco-la-fonderia]] — La fonderia
+- [[gioco-la-gru]] — La gru
+- [[gioco-la-nostra-citta]] — La nostra città
+- [[gioco-laboratorio-del-futuro]] — Laboratorio del futuro
+- [[gioco-lo-scenografo]] — Lo scenografo
+- [[gioco-mercato-dei-dati]] — Il mercato dei dati
+- [[gioco-motore-che-mente]] — Il motore che mente
+- [[gioco-nemico-invisibile]] — Il nemico invisibile
+- [[gioco-oleificio-interattivo]] — Oleificio interattivo
+- [[gioco-ora-di-punta]] — Ora di punta
+- [[gioco-pezzo-misterioso]] — Il pezzo misterioso
+- [[gioco-pitch-investitore]] — Pitch all’investitore
+- [[gioco-progetta-la-confezione]] — Progetta la confezione
+- [[gioco-progetta-per-tutti]] — Progetta per tutti
+- [[gioco-quadro-guasto]] — Il quadro guasto
+- [[gioco-rete-in-equilibrio]] — Rete in equilibrio
+- [[gioco-riga-e-compasso]] — Solo riga e compasso
+- [[gioco-robot-in-pista]] — Robot in pista
+- [[gioco-router-umani]] — Router umani
+- [[gioco-rover-su-marte]] — Rover su Marte
+- [[gioco-sala-controllo]] — Sala controllo
+- [[gioco-settimana-di-energia]] — Una settimana di energia
+- [[gioco-sistema-operativo-a-squadre]] — Il sistema operativo a squadre
+- [[gioco-squadra-rossa-squadra-blu]] — Squadra rossa, squadra blu
+- [[gioco-torneo-degli-ordinamenti]] — Torneo degli ordinamenti
+- [[gioco-torri-di-cubetti]] — Torri di cubetti
+- [[gioco-troll-in-redazione]] — Il troll in redazione
+- [[gioco-vita-di-un-oggetto]] — Vita di un oggetto
+
+*Totale pagine di contenuto: 307.*
